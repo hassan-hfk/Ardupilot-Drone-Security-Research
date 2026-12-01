@@ -2,6 +2,18 @@
 
 A collection of work I did covering drone operations, flight controller internals, MAVLink protocol analysis, and UAV security. Everything here runs on ArduPilot SITL — no real hardware needed to try any of it.
 
+
+<p align="center">
+  <img src="docs/flight_from_tlog.png" width="900" alt="Flight path and altitude reconstructed from captured MAVLink telemetry"/>
+  <br/><i>Two SITL flights reconstructed from the MAVLink capture in <code>03-mavlink-traffic-analysis/flight.tlog</code>: ground track, altitude, and the mode changes (GUIDED, RTL, LAND) visible in the traffic</i>
+</p>
+
+<p align="center">
+  <img src="03-mavlink-traffic-analysis/wireshark-screenshots/arm_disarm.JPG" width="48%" alt="Wireshark capture of a MAVLink arm/disarm command"/>
+  <img src="03-mavlink-traffic-analysis/wireshark-screenshots/mode_change.JPG" width="48%" alt="Wireshark capture of a MAVLink mode change"/>
+  <br/><i>Identifying MAVLink commands in Wireshark: arm/disarm (left) and a flight-mode change (right)</i>
+</p>
+
 The work is split into five areas, each building on the previous one:
 
 ---
